@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    text-align: center;
+    padding: 50px;
+}
+
+.profile {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.profile img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 20px;
+    background: #2457d6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
